@@ -4,4 +4,10 @@
 
 - Hackathon info: [Easy A](https://easya-ltd.notion.site/EasyA-Consensus-Hackathon-Toronto-1debf8719d6d80be9ddfe9f9b0d38397)
 
+Full help docs Stellar CLI:  https://github.com/stellar/soroban-examples/blob/main/FULL_HELP_DOCS.md
+
+Helpful Scripts:  https://gist.github.com/anataliocs/f86099edb625f61b9f012e5286abb2ee.js
+
+
+
 
